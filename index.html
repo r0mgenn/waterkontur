@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Станции биологической очистки для частного дома с установкой под ключ в Ярославле, Кинешме, Иваново и Костроме. Бесплатный расчёт стоимости за 15 минут.">
+  <title>ВодаКонтур — Станции биологической очистки под ключ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="ВодаКонтур — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2F9E6F"/>
+                <stop offset="1" stop-color="#1F7AB8"/>
+              </linearGradient>
+            </defs>
+            <circle cx="18" cy="18" r="16" stroke="url(#logoGrad)" stroke-width="2.5"/>
+            <path d="M18 8C18 8 11 16.2 11 20.5C11 24.6421 14.134 28 18 28C21.866 28 25 24.6421 25 20.5C25 16.2 18 8 18 8Z" fill="url(#logoGrad)" fill-opacity="0.18" stroke="url(#logoGrad)" stroke-width="1.8"/>
+            <path d="M14.5 21.5C14.5 21.5 16 23.5 18 23.5C20 23.5 21.5 21.5 21.5 21.5" stroke="#1F7AB8" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Вода<span class="brand-accent">Контур</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="#solutions">Решения</a>
+        <a class="nav-link" href="#steps">Как работаем</a>
+        <a class="nav-link" href="#projects">Наши работы</a>
+        <a class="nav-link" href="#faq">Вопросы</a>
+        <a class="nav-phone" href="tel:+70000000000">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="nav-phone-text">+7 (___) ___-__-__</span>
+        </a>
+        <a class="btn btn-primary btn-small nav-cta" href="#calc">Рассчитать стоимость</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-label="Первый экран">
+      <div class="hero-bg-decor" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Ярославль · Кинешма · Иваново · Кострома
+          </p>
+          <h1 class="hero-title">
+            Эффективные станции биологической очистки
+            <span class="text-gradient">для частного дома</span> с установкой под ключ
+          </h1>
+          <p class="hero-lead">
+            Канализация без подключения к центральной сети и без запаха на участке при исправной работе станции. Подберём модель под ваш дом, доставим, установим и запустим.
+          </p>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#calc">
+              Рассчитать стоимость
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <p class="hero-cta-note">Бесплатный расчёт стоимости <strong>за 15 минут</strong></p>
+          </div>
+          <ul class="hero-trust">
+            <li class="hero-trust-item">
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Подбор под условия участка</span>
+            </li>
+            <li class="hero-trust-item">
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Монтаж и запуск за 1 день*</span>
+            </li>
+            <li class="hero-trust-item">
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Гарантия и понятный сервис</span>
+            </li>
+          </ul>
+          <p class="hero-footnote">* при стандартных условиях участка</p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-card">
+            <div class="photo-placeholder photo-placeholder-hero">
+              <div class="photo-placeholder-inner">
+                <svg width="56" height="56" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <p class="photo-placeholder-title">Фото установленной станции на участке</p>
+                <p class="photo-placeholder-sub">Заглушка для реального фото объекта</p>
+              </div>
+              <div class="photo-badge photo-badge-top">
+                <span class="photo-badge-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span>Работа под ключ</span>
+              </div>
+              <div class="photo-badge photo-badge-bottom">
+                <span class="photo-badge-value">до 50</span>
+                <span class="photo-badge-label">лет службы корпуса*</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#solutions" aria-label="Прокрутить вниз">
+        <span>Подробнее</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </section>
+
+    <!-- Solutions comparison -->
+    <section class="section section-soft" id="solutions">
+      <div class="container">
+        <div class="section-heading section-heading-split">
+          <div>
+            <p class="eyebrow">Выбор решения</p>
+            <h2 class="section-title">Канализация работает, даже если на вашей улице нет центральной сети</h2>
+          </div>
+          <p class="section-lead">Сравните варианты и выберите тот, который подходит вашему участку, дому и привычному образу жизни.</p>
+        </div>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Вариант</th>
+                <th>Что нужно учесть</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="compare-option">
+                  <span class="compare-option-icon compare-option-icon-muted" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8 8h8v8H8z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span>Герметичная накопительная ёмкость</span>
+                </td>
+                <td>Стоки накапливаются в ёмкости. Когда она заполняется, нужно вызывать ассенизатора.</td>
+              </tr>
+              <tr>
+                <td class="compare-option">
+                  <span class="compare-option-icon compare-option-icon-muted" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                  </span>
+                  <span>Септик с почвенной доочисткой</span>
+                </td>
+                <td>Для доочистки требуется место на участке и подходящие грунтовые условия.</td>
+              </tr>
+              <tr class="compare-row-featured">
+                <td class="compare-option">
+                  <span class="compare-option-icon compare-option-icon-accent" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span><strong>Станция биологической очистки</strong><span class="compare-badge">Рекомендуем</span></span>
+                </td>
+                <td>Стоки очищаются внутри станции. Способ отвода очищенной воды подбирают под условия участка.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <div class="benefit-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 9.8V21h13V9.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="benefit-title">Не нужна центральная канализация</h3>
+            <p class="benefit-text">Вы пользуетесь душем, туалетом и стиральной машиной, а стоки поступают в станцию на вашем участке. Для энергозависимой модели нужна постоянная подача электричества.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3c-3.5 4.5-6 7.9-6 11a6 6 0 1 0 12 0c0-3.1-2.5-6.5-6-11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 14.5s1.2 1.5 3 1.5 3-1.5 3-1.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="benefit-title">Без запаха при исправной работе</h3>
+            <p class="benefit-text">Станция очищает стоки, а не просто накапливает их. При монтаже предусмотрим вентиляцию и отвод очищенной воды, чтобы не сбрасывать неочищенные стоки на участок.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="benefit-title">До 50 лет службы корпуса</h3>
+            <p class="benefit-text">Срок зависит от модели и указан в её паспорте. Гарантия и срок службы оборудования внутри станции могут отличаться.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4v5h.582m14.356 2A8.001 8.001 0 0 0 4.582 9M4.582 9H9m11 11v-5h-.581m0 0a8.003 8.003 0 0 1-13.357 2m13.357-2H15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="benefit-title">Не нужно вывозить весь объём стоков</h3>
+            <p class="benefit-text">Вместо откачки заполненной ёмкости станцию обслуживают по регламенту: удаляют избыточный ил и проверяют оборудование.</p>
+          </article>
+        </div>
+
+        <div class="expert-note">
+          <div class="expert-note-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 9v4m0 4h.01M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="expert-note-body">
+            <p class="expert-note-title">Инженер проконсультирует бесплатно</p>
+            <p class="expert-note-text">Если весной поднимается вода или вы не знаете, куда её отводить после очистки, инженер учтёт это при подборе модели и схемы монтажа.</p>
+          </div>
+          <a class="btn btn-outline" href="#calc">Получить консультацию</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="section" id="steps">
+      <div class="container">
+        <div class="section-heading section-heading-center">
+          <p class="eyebrow">Как это происходит</p>
+          <h2 class="section-title">От заявки до запуска станции — 4 шага</h2>
+          <p class="section-lead">Понятный процесс без лишних хлопот: вы знаете, что будет происходить на каждом этапе.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-card-top">
+              <span class="step-num">01</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m9 14 2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3 class="step-title">Оставляете заявку</h3>
+            <p class="step-text">Укажите, сколько человек живёт в доме, что известно о грунтовых водах и какую модель вы рассматриваете. Если модель ещё не выбрали, так и отметьте. За 15 минут подготовим бесплатный предварительный расчёт.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card-top">
+              <span class="step-num">02</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M15.5 8.5 18 6m-1-2.5 3 3M9 11l2 2 4.5-4.5M20 12a8 8 0 1 1-3.2-6.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3 class="step-title">Инженер бесплатно выезжает на замер</h3>
+            <p class="step-text">Проверит, где выходит канализационная труба из дома, где можно разместить станцию и как отвести очищенную воду. После замера уточним состав работ и итоговую стоимость.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card-top">
+              <span class="step-num">03</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3 class="step-title">Доставляем и устанавливаем за 1 день</h3>
+            <p class="step-text">При стандартных условиях доставим станцию, установим её, подключим к канализации дома и запустим за один день. Если участок требует дополнительных работ, согласуем сроки до монтажа.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card-top">
+              <span class="step-num">04</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.745 3.745 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3 class="step-title">Передаём гарантию и объясняем, когда нужен сервис</h3>
+            <p class="step-text">После запуска покажем, как пользоваться станцией и что делать при отключении электричества. Передадим гарантийные документы и график обслуживания для вашей модели.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculator / Form -->
+    <section class="section section-calc" id="calc">
+      <div class="container calc-grid">
+        <div class="calc-intro">
+          <p class="eyebrow">Предварительный расчёт</p>
+          <h2 class="section-title">Рассчитайте стоимость станции с установкой</h2>
+          <p class="section-lead">Бесплатный предварительный расчёт за 15 минут. Укажем отдельно стоимость станции, доставки и работ по монтажу.</p>
+
+          <ul class="calc-points">
+            <li class="calc-point">
+              <span class="calc-point-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <span>Расчёт за 15 минут после заявки</span>
+            </li>
+            <li class="calc-point">
+              <span class="calc-point-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 7H7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M9 7a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2 2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2Z" stroke="currentColor" stroke-width="1.7"/></svg>
+              </span>
+              <span>Стоимость станции, доставки и монтажа — отдельно</span>
+            </li>
+            <li class="calc-point">
+              <span class="calc-point-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M16 8a4 4 0 1 0-8 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M4 20a8 8 0 0 1 16 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m16 11 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Инженер поможет с подбором, даже если данных мало</span>
+            </li>
+          </ul>
+
+          <div class="calc-reassurance">
+            <p>Если вы не знаете уровень грунтовых вод или не выбрали модель, всё равно отправляйте заявку. Для первого расчёта достаточно того, что вам уже известно.</p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <form class="calc-form" id="calc-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="people">Сколько человек живёт в доме?</label>
+              <input class="form-input" type="number" id="people" name="people" min="1" max="50" placeholder="Например, 4" inputmode="numeric">
+              <p class="form-hint">Если гости часто остаются на ночь, расскажите об этом при звонке.</p>
+            </div>
+
+            <div class="form-group">
+              <span class="form-label" id="water-label">Поднимаются ли грунтовые воды близко к поверхности?</span>
+              <div class="choice-group" role="radiogroup" aria-labelledby="water-label">
+                <label class="choice">
+                  <input type="radio" name="groundwater" value="yes">
+                  <span class="choice-ui">Да</span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="groundwater" value="no">
+                  <span class="choice-ui">Нет</span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="groundwater" value="unknown" checked>
+                  <span class="choice-ui">Не знаю</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="model">Какую модель станции вы рассматриваете?</label>
+              <div class="select-wrap">
+                <select class="form-input form-select" id="model" name="model">
+                  <option value="help" selected>Помогите подобрать</option>
+                  <option value="catalog-1">Модель для 3–5 человек (из каталога)</option>
+                  <option value="catalog-2">Модель для 6–8 человек (из каталога)</option>
+                  <option value="catalog-3">Модель для 9–12 человек (из каталога)</option>
+                  <option value="other">Другая модель / уже есть вариант</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="name">Ваше имя</label>
+                <input class="form-input" type="text" id="name" name="name" autocomplete="name" placeholder="Как к вам обращаться?" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="phone">Телефон</label>
+                <input class="form-input" type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+                <p class="form-error" id="phone-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Рассчитать стоимость
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+
+            <p class="form-consent">Нажимая кнопку, вы соглашаетесь на обработку персональных данных в соответствии с <a class="link-muted" href="#privacy" id="privacy-link">политикой конфиденциальности</a>.</p>
+
+            <div class="form-success" id="form-success" role="status" aria-live="polite" aria-hidden="true">
+              <div class="form-success-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <p class="form-success-title">Заявка принята</p>
+                <p class="form-success-text">Подготовим расчёт за 15 минут и свяжемся с вами по указанному телефону.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section section-soft" id="reviews">
+      <div class="container">
+        <div class="section-heading section-heading-split">
+          <div>
+            <p class="eyebrow">Отзывы клиентов</p>
+            <h2 class="section-title">Что владельцы домов говорят о монтаже и работе станции</h2>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-card-top">
+              <div class="review-avatar" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M20 21a8 8 0 0 0-16 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.7"/></svg>
+              </div>
+              <div class="review-meta">
+                <p class="review-name">[Имя клиента]</p>
+                <p class="review-place">[Населённый пункт] · [Модель станции]</p>
+              </div>
+            </div>
+            <div class="review-placeholder-body">
+              <p class="review-placeholder-label">Место для подтверждённого отзыва</p>
+              <p class="review-placeholder-text">Текст отзыва будет добавлен после получения разрешения клиента. Вымышленные цитаты не публикуются.</p>
+            </div>
+            <div class="review-photo-slot">
+              <span class="review-photo-slot-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2 1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Фото клиента или объекта</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card-top">
+              <div class="review-avatar" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M20 21a8 8 0 0 0-16 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.7"/></svg>
+              </div>
+              <div class="review-meta">
+                <p class="review-name">[Имя клиента]</p>
+                <p class="review-place">[Населённый пункт] · [Модель станции]</p>
+              </div>
+            </div>
+            <div class="review-placeholder-body">
+              <p class="review-placeholder-label">Место для подтверждённого отзыва</p>
+              <p class="review-placeholder-text">Текст отзыва будет добавлен после получения разрешения клиента. Вымышленные цитаты не публикуются.</p>
+            </div>
+            <div class="review-photo-slot">
+              <span class="review-photo-slot-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2 1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Фото клиента или объекта</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card-top">
+              <div class="review-avatar" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M20 21a8 8 0 0 0-16 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.7"/></svg>
+              </div>
+              <div class="review-meta">
+                <p class="review-name">[Имя клиента]</p>
+                <p class="review-place">[Населённый пункт] · [Модель станции]</p>
+              </div>
+            </div>
+            <div class="review-placeholder-body">
+              <p class="review-placeholder-label">Место для подтверждённого отзыва</p>
+              <p class="review-placeholder-text">Текст отзыва будет добавлен после получения разрешения клиента. Вымышленные цитаты не публикуются.</p>
+            </div>
+            <div class="review-photo-slot">
+              <span class="review-photo-slot-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2 1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Фото клиента или объекта</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="reviews-note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:-3px; flex-shrink:0;"><path d="M12 9v4m0 4h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <span>Публикуем только реальные отзывы с разрешения клиентов.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading section-heading-split">
+          <div>
+            <p class="eyebrow">Наши работы</p>
+            <h2 class="section-title">Где поставили станцию и как отвели воду</h2>
+          </div>
+          <p class="section-lead">Реальные объекты показывают главное: как станция вписана в участок и как организован отвод очищенной воды с учётом условий.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-media">
+              <div class="project-media-main photo-placeholder">
+                <div class="photo-placeholder-inner">
+                  <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2 1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <p class="photo-placeholder-title">Фото объекта</p>
+                  <p class="photo-placeholder-sub">До / во время / после монтажа</p>
+                </div>
+              </div>
+              <div class="project-media-strip">
+                <div class="project-thumb photo-placeholder"><span>До</span></div>
+                <div class="project-thumb photo-placeholder"><span>Монтаж</span></div>
+                <div class="project-thumb photo-placeholder"><span>После</span></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-location">[Населённый пункт]</p>
+              <h3 class="project-title">[Модель станции] для дома на [число] человек</h3>
+              <dl class="project-details">
+                <div class="project-detail">
+                  <dt>Условия участка</dt>
+                  <dd>[Уровень грунтовых вод, особенности грунта или размещения]</dd>
+                </div>
+                <div class="project-detail">
+                  <dt>Что сделали</dt>
+                  <dd>[Где установили станцию, как подключили дом и куда отвели очищенную воду]</dd>
+                </div>
+                <div class="project-detail">
+                  <dt>Срок монтажа</dt>
+                  <dd>[Фактический срок]</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <div class="project-media-main photo-placeholder">
+                <div class="photo-placeholder-inner">
+                  <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2 1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <p class="photo-placeholder-title">Фото объекта</p>
+                  <p class="photo-placeholder-sub">До / во время / после монтажа</p>
+                </div>
+              </div>
+              <div class="project-media-strip">
+                <div class="project-thumb photo-placeholder"><span>До</span></div>
+                <div class="project-thumb photo-placeholder"><span>Монтаж</span></div>
+                <div class="project-thumb photo-placeholder"><span>После</span></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-location">[Населённый пункт]</p>
+              <h3 class="project-title">[Модель станции] для дома на [число] человек</h3>
+              <dl class="project-details">
+                <div class="project-detail">
+                  <dt>Условия участка</dt>
+                  <dd>[Уровень грунтовых вод, особенности грунта или размещения]</dd>
+                </div>
+                <div class="project-detail">
+                  <dt>Что сделали</dt>
+                  <dd>[Где установили станцию, как подключили дом и куда отвели очищенную воду]</dd>
+                </div>
+                <div class="project-detail">
+                  <dt>Срок монтажа</dt>
+                  <dd>[Фактический срок]</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-soft" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <p class="eyebrow">Частые вопросы</p>
+          <h2 class="section-title">Отвечаем на то, что важно перед выбором</h2>
+          <p class="section-lead">Если вашего вопроса здесь нет — задайте его инженеру. Консультация бесплатная, а ответ будет привязан к условиям вашего участка.</p>
+          <a class="btn btn-outline" href="#calc">Задать вопрос</a>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span class="faq-question-text">Сколько стоит станция с установкой?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Цена зависит от модели, условий на участке, длины труб и способа отвода очищенной воды. За 15 минут после заявки вы получите предварительный расчёт. Итоговую стоимость согласуем после бесплатного замера, до начала работ.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span class="faq-question-text">Как станция очищает стоки?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Стоки из дома поступают в станцию, где микроорганизмы перерабатывают органические загрязнения. Очищенную воду отводят по схеме, подобранной для участка. Эта вода не предназначена для питья.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span class="faq-question-text">Можно ли установить станцию при высоких грунтовых водах?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Да, если модель и схема монтажа подходят для этих условий. На замере инженер проверит место установки и предложит способ отвода воды с учётом сезонного подъёма грунтовых вод.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span class="faq-question-text">Что будет, если отключат электричество?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>У энергозависимой модели без питания перестаёт работать часть оборудования. До покупки уточните у инженера, как долго выбранная станция может оставаться без питания и нужно ли в это время ограничить расход воды.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span class="faq-question-text">Подойдёт ли станция для дачи, где не живут зимой?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Не все модели рассчитаны на длительные перерывы. Укажите, в какие месяцы вы пользуетесь домом: инженер подберёт модель и объяснит, нужна ли консервация на зиму.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span class="faq-question-text">Какие документы нужны для расчёта и установки?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Для заявки документы не нужны. Если у вас есть план участка с домом, скважиной или колодцем, покажите его инженеру на замере. Требования к размещению станции и отводу воды уточняются для конкретного участка.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section final-cta">
+      <div class="container final-cta-inner">
+        <div class="final-cta-content">
+          <p class="eyebrow">Готовы помочь с выбором</p>
+          <h2 class="section-title">Рассчитайте стоимость канализации для вашего дома</h2>
+          <p class="section-lead">Укажите число жильцов и то, что знаете об участке. Если модель ещё не выбрали, инженер поможет с подбором.</p>
+          <div class="final-cta-actions">
+            <a class="btn btn-primary" href="#calc">Оставить заявку</a>
+            <p class="final-cta-note">Бесплатный расчёт за 15 минут</p>
+          </div>
+        </div>
+        <div class="final-cta-card" aria-hidden="true">
+          <div class="final-cta-card-item">
+            <span class="final-cta-card-label">Расчёт</span>
+            <span class="final-cta-card-value">за 15 минут</span>
+          </div>
+          <div class="final-cta-card-item">
+            <span class="final-cta-card-label">Выезд инженера</span>
+            <span class="final-cta-card-value">бесплатно</span>
+          </div>
+          <div class="final-cta-card-item">
+            <span class="final-cta-card-label">Монтаж</span>
+            <span class="final-cta-card-value">под ключ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a class="brand brand-footer" href="#top" aria-label="ВодаКонтур — на главную">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="18" cy="18" r="16" stroke="url(#logoGrad)" stroke-width="2.5"/>
+              <path d="M18 8C18 8 11 16.2 11 20.5C11 24.6421 14.134 28 18 28C21.866 28 25 24.6421 25 20.5C25 16.2 18 8 18 8Z" fill="url(#logoGrad)" fill-opacity="0.18" stroke="url(#logoGrad)" stroke-width="1.8"/>
+              <path d="M14.5 21.5C14.5 21.5 16 23.5 18 23.5C20 23.5 21.5 21.5 21.5 21.5" stroke="#1F7AB8" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-name">Вода<span class="brand-accent">Контур</span></span>
+        </a>
+        <p class="footer-tagline">Станции биологической очистки для частного дома. Подбор, доставка, монтаж и запуск.</p>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-title">География работы</p>
+        <p class="footer-text">Доставка и монтаж:</p>
+        <ul class="footer-list">
+          <li>Ярославль</li>
+          <li>Кинешма</li>
+          <li>Иваново</li>
+          <li>Кострома</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-title">Контакты</p>
+        <ul class="footer-contacts">
+          <li>
+            <span class="footer-contact-label">Телефон</span>
+            <a class="footer-contact-value" href="tel:+70000000000">[+7 (___) ___-__-__]</a>
+          </li>
+          <li>
+            <span class="footer-contact-label">Email</span>
+            <a class="footer-contact-value" href="mailto:info@vodakontur.ru">[info@vodakontur.ru]</a>
+          </li>
+          <li>
+            <span class="footer-contact-label">Мессенджеры</span>
+            <div class="footer-messengers">
+              <a class="messenger-link" href="#" aria-label="WhatsApp (укажите ссылку)">WhatsApp</a>
+              <span class="messenger-sep" aria-hidden="true">/</span>
+              <a class="messenger-link" href="#" aria-label="Viber (укажите ссылку)">Viber</a>
+            </div>
+            <p class="footer-contact-note">[ссылки на действующие каналы]</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-title">Документы</p>
+        <ul class="footer-list footer-list-links">
+          <li><a class="footer-link" href="#privacy" id="privacy-link-footer">Политика конфиденциальности</a></li>
+          <li><a class="footer-link" href="#calc">Рассчитать стоимость</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copy">&copy; <span id="year"></span> ВодаКонтур. Все права защищены.</p>
+      <p class="footer-note">Информация на сайте не является публичной офертой.</p>
+    </div>
+  </footer>
+
+  <!-- Privacy modal (simple) -->
+  <div class="modal" id="privacy-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
+    <div class="modal-backdrop" id="privacy-backdrop"></div>
+    <div class="modal-panel" role="document">
+      <div class="modal-header">
+        <h2 class="modal-title" id="privacy-modal-title">Политика конфиденциальности</h2>
+        <button class="modal-close" id="privacy-close" aria-label="Закрыть">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p>Здесь размещается политика конфиденциальности компании «ВодаКонтур».</p>
+        <p>В рабочей версии на этой странице указываются: какие персональные данные собираются (имя, телефон, данные о доме и участке), цели обработки (подготовка расчёта, обратная связь), срок хранения, порядок отзыва согласия и контакты оператора персональных данных.</p>
+        <p class="modal-placeholder-note">Это заглушка раздела. Перед публикацией сайта вставьте актуальный текст политики.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
